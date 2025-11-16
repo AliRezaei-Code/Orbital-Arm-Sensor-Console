@@ -15,6 +15,7 @@
 
 namespace {
 
+/** @brief Represents a single recorded telemetry entry on disk. */
 struct Record {
     std::uint64_t timestamp_ns;
     oasc::comms::MessageType type;

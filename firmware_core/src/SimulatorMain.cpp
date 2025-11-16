@@ -33,6 +33,7 @@ void sendFrame(UdpPublisher& publisher, comms::MessageType type,
 }  // namespace
 }  // namespace oasc::firmware
 
+/** @brief Application entry point for the standalone sensor simulator. */
 int main(int argc, char** argv) {
     using namespace std::chrono;
     using namespace oasc::firmware;
